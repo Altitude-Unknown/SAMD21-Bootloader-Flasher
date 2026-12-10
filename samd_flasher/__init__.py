@@ -6,4 +6,4 @@ controller (samd21). It needs only the Python standard library.
 """
 
 APP_NAME = "Altitude SAMD21 Bootloader Flasher"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
