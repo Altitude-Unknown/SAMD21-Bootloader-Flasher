@@ -1,8 +1,14 @@
-**Altitude SAMD21 Bootloader Flasher 1.0.0** is a rewrite: the app now talks
+**Altitude SAMD21 Bootloader Flasher 1.0.1** has a new purple **BOOT**
+icon, so it is easy to tell apart from the other Altitude Unknown apps in the
+Dock and taskbar. Nothing else changed from 1.0.0.
+
+## 1.0.0
+
+**Altitude SAMD21 Bootloader Flasher 1.0.0** was a rewrite: the app talks
 to the Atmel-ICE directly instead of running OpenOCD, so the download is much
 smaller and there is nothing else to install.
 
-## New
+### New
 
 - **New bootloaders.** The built-in bootloaders are the Altitude SAMD21
   Bootloader 1.0.0, written from scratch for these boards. They work the same way
